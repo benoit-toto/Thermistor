@@ -9,13 +9,4 @@ BTS CIEL — Lycée Charles de Foucauld, Nancy (France)
 
 ## Wiring Diagram
 
-```text
-      VCC (5V)
-         │
-       [ Rt ]   NTC Thermistor
-         │
-         ├──────────► Analog Input (A0 / ADC)
-         │
-       [ R0 ]   Fixed Resistor
-         │
-        GND
+<img width="481" height="617" alt="image" src="https://github.com/user-attachments/assets/99818151-4690-47c9-9c0d-f3b58136334b" />
