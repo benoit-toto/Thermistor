@@ -1,0 +1,20 @@
+{
+  "name": "Thermistor",
+  "version": "1.0.0",
+  "description": "C++ library to measure temperature in Kelvin, Celsius, or Fahrenheit using an NTC thermistor in a voltage divider.",
+  "keywords": "thermistor, ntc, temperature, sensor, adc, arduino",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benoit-toto/Thermistor.git"
+  },
+  "authors": [
+    {
+      "name": "Benoit",
+      "email": "benoit.toussaint2004@gmail.com",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "frameworks": "*",
+  "platforms": "*"
+}
